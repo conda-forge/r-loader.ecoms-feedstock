@@ -3,14 +3,14 @@
 
 package:
   name: r-loader.ecoms
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url: https://github.com/SantanderMetGroup/loadeR.ECOMS/archive/refs/tags/v{{ version }}.tar.gz
   sha256: 0dc57140cc050e8cbe80a5db5f76f7214ae63a0776c844f2e1af8bb6d8818abf
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
